@@ -1,7 +1,6 @@
 ---
 name: new-poster
 description: Create an evidence-backed LaTeX research poster from a paper, results, and figures using a separately maintained, commit-pinned aumona/poster-harness checkout. Use for new academic/conference posters; not for Reveal.js slide decks or generic PDFs.
-version: 0.1.0
 ---
 
 # New Research Poster (external Poster Harness)
