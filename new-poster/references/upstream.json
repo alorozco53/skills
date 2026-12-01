@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/aumona/poster-harness.git",
+  "commit": "b38d29a99938dbbb5885668c07546ff1da65e757",
+  "template_dir": "~/Projects/poster-harness",
+  "posters_dir": "~/Projects/presentations/posters"
+}
